@@ -8,4 +8,27 @@ The observed event dates are 1964-03-11 to 2026-11-22. The later 23–29° N, 56
 
 The audit creates `outputs/events_normalized.csv` and `outputs/magnitude_reports.csv`; Week 2 creates Version A `outputs/catalog_week2.csv` and sidecars; W31–W33 create summaries and diagnostics. These names describe source-project lineage; the data are not shipped here. The original plan mentions USGS and active faults, but their acquisition or use has not been established. See [dictionary](data_dictionary.md) and [code evolution](code_evolution.md).
 
-Raw data, event-level derivatives, aggregates, figures, source reports and notebooks each need applicable rights, privacy and publication review. No third-party licence, citation, acquisition date or supervisor approval is inferred. The project guidance and source `Makran/reports/catalog_audit.md`, `week2_processing_report.md`, `w03_provenance.md` and `week3_final_report.md` §1 supply the evidence; none is included here. The historical provenance draft remains in the private clone.
+Raw data, event-level derivatives, aggregates, figures, source reports and notebooks each need applicable rights, privacy and publication review. No third-party licence, acquisition date or supervisor approval is inferred. The recommended ISC product citation is provided below; it does not establish the provenance or redistribution rights of the local export. The project guidance and source `Makran/reports/catalog_audit.md`, `week2_processing_report.md`, `w03_provenance.md` and `week3_final_report.md` §1 supply the evidence; none is included here. The historical provenance draft remains in the private clone.
+
+
+## ISC product citation and database edition
+
+The International Seismological Centre requires citation of data retrieved
+from its Bulletin. The recommended product citation is:
+
+International Seismological Centre (2026), *On-line Bulletin*,
+https://doi.org/10.31905/D808B830.
+
+The ISC provides distinct database options:
+- `ISC Bulletin`: includes reviewed and unreviewed events.
+- `Reviewed ISC Bulletin`: a subset reviewed by ISC analysts.
+
+The original database option selected for the local CSV export is unknown.
+The available source file and historical records do not establish this choice.
+
+The historical catalogue audit dated 2026-12-09 checked the existing local
+file and did not download a new catalogue. It therefore did not recover
+the original acquisition metadata.
+
+This citation does not independently verify the acquisition chain, the
+database option used, or permission to redistribute the local CSV.
