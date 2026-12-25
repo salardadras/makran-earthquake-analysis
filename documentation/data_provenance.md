@@ -32,3 +32,34 @@ the original acquisition metadata.
 
 This citation does not independently verify the acquisition chain, the
 database option used, or permission to redistribute the local CSV.
+
+## Redistribution and licensing status
+
+The ISC Bulletin is publicly accessible through web searches, web services
+and other documented access methods. The ISC requires citation of retrieved
+data and recommends citing relevant methodological publications.
+
+Official references:
+- ISC Bulletin: https://www.isc.ac.uk/iscbulletin/
+- Citation requirements: https://www.isc.ac.uk/iscbulletin/citing.php
+- ISC Data Management Policy:
+  https://www.isc.ac.uk/include/ISC-DMP_approved-by-GC2023.pdf
+- ISC Data Collection Policy:
+  https://www.isc.ac.uk/include/ISC_DCP_for-GC-voted-in.pdf
+
+The ISC Data Collection Policy discusses data-sharing agreements with
+contributing agencies and the effort to obtain free and open terms for
+further distribution. This does not independently establish a general
+redistribution licence for downstream users of Bulletin exports.
+
+No general licence or explicit permission for public redistribution of
+the project's local ISC CSV export was identified in the official pages
+reviewed on 2026-12-26.
+
+The original database option and acquisition history of the local export
+remain unknown. Therefore, raw catalogue data and event-level derivatives
+remain excluded from this public repository. Aggregate tables, figures
+and reports require separate review before redistribution.
+
+The project must not claim an open-data licence for the ISC export unless
+the applicable terms are confirmed by the ISC or other relevant rights holders.
