@@ -2,9 +2,13 @@
 
 **Research status:** This is a preliminary research baseline and has not yet received supervisor approval.
 
-The supported provisional entry point is `pipelines/run_pipeline.py`; historical scripts are references. See [development standards](development_standards.md) for testing and [modular pipeline](modular_pipeline.md) for input contracts. A clean independent installation has not been verified.
+The supported provisional entry point is `pipelines/run_pipeline.py`; historical scripts are references. See [development standards](development_standards.md) for testing and [modular pipeline](modular_pipeline.md) for input contracts. The scope and limitations of the fresh installation validation are described below.
 
-**Not independently reproducible as cloned.** These instructions describe an isolated environment, not a verified fresh installation or permission to use or redistribute data. No packages were installed; the modular pipeline has been run privately using existing inputs. Resolve [data rights and missing inputs](data_provenance.md) and [technical blockers](limitations_and_open_questions.md) first.
+**Installation and synthetic-test validation:** A fresh isolated environment was created from this release snapshot on Ubuntu 24.04.5 LTS with Python 3.12.3. Installing requirements.txt, pip check, importing Matplotlib 3.11.2, running all 40 synthetic tests, and checking the pipeline CLI help all succeeded.
+
+The validation did not include a full pipeline run against historical inputs. The complete scientific workflow is therefore not independently reproducible from this public repository alone. This validation does not establish permission to use or redistribute research data.
+
+Resolve [data rights and missing inputs](data_provenance.md) and [technical blockers](limitations_and_open_questions.md) before attempting the full workflow.
 
 ## Suggested local environment
 
@@ -18,7 +22,7 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-The unpinned `requirements.txt` lists Matplotlib for pipeline plotting; remaining script imports are standard library and a local script. A local Jupyter interface is optional for the synthetic notebook and is not installed by that file. The two historical notebooks are separate: the source Week 2 notebook uses pandas and IPython; the preserved Git notebook imports pandas, NumPy and Matplotlib. Both historical notebooks use `google.colab`; local execution needs code adaptation rather than an assumption that Colab is available. The source notebook additionally assumes mounted Drive. Do not install Colab as a substitute for validating portability.
+The `requirements.txt` pins Matplotlib 3.11.2 for pipeline plotting; remaining imports are from the standard library or local project code. Matplotlib's transitive dependencies are resolved by pip, so this file is not a complete environment lockfile. A local Jupyter interface is optional for the synthetic notebook and is not installed by that file. The two historical notebooks are separate: the source Week 2 notebook uses pandas and IPython; the preserved Git notebook imports pandas, NumPy and Matplotlib. Both historical notebooks use `google.colab`; local execution needs code adaptation rather than an assumption that Colab is available. The source notebook additionally assumes mounted Drive. Do not install Colab as a substitute for validating portability.
 
 ## Future workflow and safeguards
 

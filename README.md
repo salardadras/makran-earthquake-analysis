@@ -18,7 +18,7 @@ See the [methodology](documentation/methodology.md), [decision record](documenta
 
 ## Installation and inputs
 
-Use the [setup guide](documentation/setup.md) for environment details. An independent clean installation has not been verified. In an authorized environment, a starting point is:
+Use the [setup guide](documentation/setup.md) for environment details. A fresh isolated installation was verified on Ubuntu 24.04.5 LTS with Python 3.12.3 and Matplotlib 3.11.2. Dependency installation, pip check, Matplotlib import, all 40 synthetic tests, and the pipeline CLI help check succeeded. The full pipeline was not rerun against historical inputs during this validation. In an authorized environment, a starting point is:
 
 ```sh
 python3 -m venv .venv
@@ -26,7 +26,7 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-The unpinned requirements specify Matplotlib for figures. The raw catalogue, event-level records and required historical supporting files are not distributed. Acquisition, citation and redistribution details remain unresolved; see [data provenance](documentation/data_provenance.md). Do not infer data-use permission from the presence of code.
+The requirements file pins Matplotlib 3.11.2 for figures; its transitive dependencies are resolved by pip. The raw catalogue, event-level records and required historical supporting files are not distributed. Acquisition, citation and redistribution details remain unresolved; see [data provenance](documentation/data_provenance.md). Do not infer data-use permission from the presence of code.
 
 ## Execution and reproducibility
 
