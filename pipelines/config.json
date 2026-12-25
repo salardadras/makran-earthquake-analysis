@@ -1,0 +1,13 @@
+{
+  "output_root": null,
+  "output_dir": "run-001",
+  "bootstrap_input_order": "canonical_sorted",
+  "inputs": {
+    "raw": {"path": "../input/Makran_Earthquakes.csv", "sha256": "b8c47448ea2402d970e1726ea9bea730f67cb2b550896ed64c4d11b47950df85"},
+    "catalogue": {"path": "../outputs/catalog_week2.csv", "sha256": "9c5480396329613b276f4c68daa01a37ad5456ad43183b31783c139a1c9e4c81"},
+    "annual_counts": {"path": "../outputs/annual_earthquake_counts.csv", "sha256": null},
+    "sample_counts": {"path": "../outputs/w03_sample_counts.csv", "sha256": null},
+    "decisions": {"path": "../reports/w03_decisions.md", "sha256": null},
+    "provenance": {"path": "../reports/w03_provenance.md", "sha256": null}
+  }
+}

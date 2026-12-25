@@ -1,0 +1,6 @@
+# Unpinned draft dependency specification. See documentation/setup.md.
+# Required for pipeline-generated figures; the core scientific code uses the standard library.
+matplotlib
+
+# Optional, for running the synthetic demonstration notebook locally: jupyter.
+# Jupyter is not required for the pipeline and is not installed by this file.

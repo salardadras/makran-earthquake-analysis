@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "Makran Earthquake Analysis"
+type: software
+message: "If you use this research software, please cite it using this metadata."
+authors:
+  - family-names: Dadras
+    given-names: Salar
+repository-code: "https://github.com/salardadras/makran-earthquake-analysis"

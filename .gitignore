@@ -1,0 +1,28 @@
+# Proposed safeguards; review every candidate before publication.
+/.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+/input/
+/outputs/catalog_week2.csv
+/outputs/events_normalized.csv
+/outputs/magnitude_reports.csv
+/outputs/magnitude_selection_review.csv
+/outputs/excluded_explosions.csv
+/outputs/isolated_induced_events.csv
+/outputs/outside_study_rectangle.csv
+/outputs/unknown_event_types_review.csv
+/outputs/unparsed_rows.csv
+/outputs/w33/w33_mb_availability_vs_selection.csv
+/outputs/w33/w33_recent_nonse_mw_gcmt.csv
+/outputs/w33/w33_record_exceptions.csv
+/logs/
+/verification/
+/reports/GapGPT_Review/
+/README_W32_restore.txt
+session-*.md
+week2-stage-*/
+*.tmp
+*.bak
+
+# These patterns do not remove files from Git history or catch every private output.
